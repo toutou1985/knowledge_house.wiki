@@ -31,7 +31,7 @@ all: 显示未追踪文件夹下的未追踪的文件
 # git checkout
 
 # git clean：删除不是管理对象的文件
-格式：git clean [选项] [dictionary] 
+格式：git clean [选项] [dictionary]   
 选项：
 * -n  :只是确认
 * -f  :强制删除
