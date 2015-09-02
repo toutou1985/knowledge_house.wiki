@@ -19,9 +19,24 @@ example:
 
 # git diff
 
-# git status
+# git status：显示工作区的状态  
+格式：git status [选项]  
+选项：
+* -u[mode], --untracked-files[=mode]  :显示未追踪目录或者文件夹  
+mode有以下值：no,all,normal  
+no: 不显示没有追踪的文件  
+nornal: 显示未追踪的文件夹和文件（不嵌套显示文件夹下的文件）  
+all: 显示未追踪文件夹下的未追踪的文件  
 
 # git checkout
+
+# git clean：删除不是管理对象的文件 
+格式：git clean [选项] [dictionary] 
+选项：
+* -n  :只是确认
+* -f  :强制删除
+* -f  :交互模式
+
 
 # git branch
 
@@ -42,5 +57,4 @@ example:
 # git remote
 
 # git config
-
 
