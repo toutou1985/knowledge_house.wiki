@@ -59,8 +59,8 @@ all: 显示未追踪文件夹下的未追踪的文件
 
 # git config
 
-# git man：显示命令的帮助说明
-格式： git man 命令名
+# git help：显示命令的帮助说明
+格式： git help 命令名
   比如：  
-  `git man add`
+  `git help add`
 
