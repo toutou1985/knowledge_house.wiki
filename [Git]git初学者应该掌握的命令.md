@@ -80,6 +80,43 @@ all: 显示未追踪文件夹下的未追踪的文件
 
    * --mixed:仅仅重置暂存区，不重置工作区。**这个模式是默认模式。**  
 
+### git reset应用场景举例
+1. 回滚最近几次commit，并把这几次commit放到叫做topic的branch上去。  
+   `$ git branch topic`  
+   `$ git reset --hard HEAD^^`  
+   `$ git checkout topic`  
+
+2. 永久删除最后几个commit  
+   `$ git reset --hard HEAD~3`
+
+3. 回滚最后一次commit  
+   `$ git reset --soft HEAD^`  
+   `$ git commit -a -c ORIG_HEAD`  
+   //commit命令中的-c commit或-C commit 意思是那意境提交的commit对象中的信息（作者，提交者，注释，时间戳等）提交.  
+   **ORIG_HEAD指向git reset --soft执行之前的HEAD;pull和merge操作时，指向执行前的HEAD**  
+
+4. 回滚git add操作
+   `$ git add a.txt b.txt`  
+   `$ git reset`  
+
+5. 回滚merge和pull操作  
+   `$ git pull`  
+   pull的时候重现了冲突    
+   `$ git reset --hard`    
+   `$ git pull . topic`  
+   没有产生冲突  
+   `$git reset --hard ORIG_HEAD`  
+
+6. 在被污染的工作区中回滚merge或者pull  
+   `$git pull`    
+   没有发生冲突  
+   `git reset --merge ORIG_HEAD`     
+   //重设暂存区但是不清除工作区  
+
+7. reset单独一个文件  
+   `$ git reset -- a.txt`  
+
+
 [git reset: 参考URL](http://blog.csdn.net/hudashi/article/details/7664464)
 
   
