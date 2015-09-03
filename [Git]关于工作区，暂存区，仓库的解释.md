@@ -1,5 +1,6 @@
 # 参考URL  
-[さるでもわかるgit入門](http://www.backlog.jp/git-guide/intro/intro1_4.html)
+[さるでもわかるgit入門](http://www.backlog.jp/git-guide/intro/intro1_4.html)  
+[git基础](https://git-scm.com/book/zh/v2/起步-Git-基础)
 
 
 # 详解
