@@ -7,7 +7,17 @@ example:
 比如：  
 `git clone https://github.com/toutou1985/knowledge_house.wiki.git` knowledge_house_local  
 
-# git add
+# git add  
+  git add有以下作用：  
+  * 用它开始跟踪新文件
+  * 把已经跟踪的在工作区修改过的文件放到暂存区
+  * 合并时把有冲突的文件标记为已经解决状态  
+  
+  example:  
+  `$ git add hello.txt`  //把hello.txt加到暂存区中（开始跟踪）    
+  `$ git add .`  //把新增加的&有修改的所有文件放到暂存区，但是不包括用rm删除的文件    
+  `$ git add -u` //只把有过修改的&删除的文件放到暂存区，但是不包括新增加的    
+  `$ git add -A` //是[git add .]和［git add -u］的并集，包括：新增加的&有修改的&删除的  
 
 # git commit
 
