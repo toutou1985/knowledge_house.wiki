@@ -23,7 +23,16 @@ example:
 
 # git commit：把暂存区的内容提交到git仓库  
 
-# git push
+# git push：将本地分支推送到远程分支  
+**用法举例**  
+1. 将本地分支推送到远程分支：指定分支名  
+   `$ git push origin 本地分支名[:远程分支名]`  
+   //远程分支名可以省略，如果不存在就新建。  
+2. 删除远程分支  
+   `$ git push origin --delete 远程分支名`  
+   or  
+   `$ git push origin :远程分支名`  
+   //省略本地分支名，则表示删除指定的远程分支。因为等同于推送一个空的本地分支到远程分支。  
 
 # git rm
 
