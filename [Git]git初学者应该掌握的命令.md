@@ -27,7 +27,21 @@ example:
 
 # git mv
 
-# git diff
+# git diff:显示各种差分  
+1. 工作区和暂存区的查分：  
+   `$ git diff`  
+
+2. 工作区和最近一次提交的差分：  
+   `$ git diff HEAD`  
+
+3. 暂存区和最近一次提交的差分：  
+   ` git diff --staged|cached`  
+
+4. 上次提交和上上次提交的差分  
+   ` git diff HEAD HEAD^`  
+
+5. 任意两次提交的差分  
+   ` git diff commit1哈希值 commit2哈希值`  
 
 # git status：显示工作区的状态  
 格式：git status [选项]  
@@ -73,4 +87,3 @@ all: 显示未追踪文件夹下的未追踪的文件
 格式： git help 命令名
   比如：  
   `git help add`
-
