@@ -63,7 +63,16 @@ no: 不显示没有追踪的文件
 nornal: 显示未追踪的文件夹和文件（不嵌套显示文件夹下的文件）  
 all: 显示未追踪文件夹下的未追踪的文件  
 
-# git checkout
+# git checkout:切换分支  
+**用法举例** 
+1. 在本地由一个分支切换到另一个分支：  
+   `$ git checkout 分支名`  
+2. 新建并切换到新分支：  
+   `$ git checkout -b 分支名`
+3. 将远程分支拉到本地并跟踪：  
+   `$ git checkout --track origin/远程分支名`  
+   or  
+   `$ git checkout -b 本地分支名  origin/远程分支名` 
 
 # git clean：删除不是管理对象的文件
 格式：git clean [选项] [dictionary]   
@@ -74,7 +83,16 @@ all: 显示未追踪文件夹下的未追踪的文件
 **所谓不是管理对象的文件，就是：未被追踪的文件（untracked files）**  
 
 
-# git branch
+# git branch:新建，追踪分支等操作。
+**用法距离**  
+1. 追踪远程分支  
+   利用git push命令将本地分支推送到远程:  
+   `$ git push origin 本地分支名:远程分支名`  
+   此时直接执行git push的话是不可用的。  
+   **需要执行以下命令来让本地分支跟踪远程分支**：  
+   `$ git --set-upstream-to=origin/远程分支名  本地分支名`
+   以上命令输出为:
+   > Branch master_8 set up to track remote branch master_8 from origin.   
 
 # git reset：将暂存回退  
 1. 将文件add之后进入暂存区之后的回退取消操作；  
