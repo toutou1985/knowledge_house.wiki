@@ -8,3 +8,9 @@ git的一些思想，在我们日常写程序的时候，如果能不经意的�
 
 # 高级命令一览
 ## git cat-file
+
+## git rev-parse
+
+## git hash-object
+
+## git update-index
