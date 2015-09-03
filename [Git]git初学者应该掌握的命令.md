@@ -65,7 +65,25 @@ all: 显示未追踪文件夹下的未追踪的文件
 
 # git branch
 
-# git reset
+# git reset：将暂存回退  
+1. 将文件add之后进入暂存区之后的回退取消操作；  
+   `$ git reset HEAD 文件名`  //取消某个文件的add操作  
+   `$ git reset HEAD`  //取消所有暂存文件的回退操作  
+
+2. git reset --hard|soft|mixed|merge|keep commit值或HEAD：  
+   将当前分支重设（reset）到指定的commit或者HEAD(HEAD是**默认**，即最新的一次提交)   
+   * --soft:暂存区和工作区中的内容不作任何改变，仅仅把HEAD指向commit。
+     这个模式的效果是，执行完毕之后，自从commit以来的所有改变都会显示在git status的"changes to be committed".  
+
+   * --hard:重设暂存区和工作区中的内容，并把HEAD指向commit。  
+     自从commit以来的修改都被丢弃。    
+
+   * --mixed:仅仅重置暂存区，不重置工作区。**这个模式是默认模式。**  
+
+[git reset: 参考URL](http://blog.csdn.net/hudashi/article/details/7664464)
+
+  
+
 
 # git show
 
