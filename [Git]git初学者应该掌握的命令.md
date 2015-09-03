@@ -156,7 +156,34 @@ all: 显示未追踪文件夹下的未追踪的文件
 
 # git show
 
-# git log
+# git log:查看提交历史纪录相关的信息 
+1. 查看提交历史纪录：    
+   格式： git log [-p] [-n] [--graph] [--since=日期|--after=日期] [--until=日期|--before=日期] [--author=] [--committer=]  
+   example:    
+   `$ git log`  
+   `$ git log -p`  
+   `$ git log -2`  
+   `$ git log -2 -p`  
+
+2. 查看特定某个文件的提交纪录    
+   格式：git log -p 文件名  
+   `$ git log -p hello.txt` 
+
+3. 查看提交区间的提交纪录--双点  
+   格式： git log 分支1..分支2  
+   功能：选出在分支2但是不在分支1中的提交  
+   example:  
+   `$ git log master..dev`
+
+ 4. 查看提交区间的提交纪录--三点   
+   格式： git log [--left-right] 分支1...分支2   
+   功能： 选出被两个分支中的一个包含但又不被两者同时包含的提交  
+   example:    
+   `$ git log --left-right master...dev` 
+
+5. 多点   
+    
+
 
 # git tag
 
