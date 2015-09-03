@@ -8,8 +8,8 @@
 指定秘密键：  
 `ssh -i  ~/karechat-keypair.pem admin@52.68.50.139`
 
-4. open:打开命令
-* 在finder中打开当前目录  
+4. open:打开命令  
+在finder中打开当前目录:    
 `$ open .`  
-* 打开safari  
+打开safari:    
 `$ open /Applications/Safari.app/`
