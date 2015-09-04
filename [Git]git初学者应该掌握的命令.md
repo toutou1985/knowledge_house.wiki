@@ -34,7 +34,8 @@ example:
    `$ git push origin :远程分支名`  
    //省略本地分支名，则表示删除指定的远程分支。因为等同于推送一个空的本地分支到远程分支。  
 
-# git rm
+# git rm：从暂存区里删除文件  
+  格式：git rm [选项] 文件名
 
 # git mv
 
@@ -63,8 +64,8 @@ no: 不显示没有追踪的文件
 nornal: 显示未追踪的文件夹和文件（不嵌套显示文件夹下的文件）  
 all: 显示未追踪文件夹下的未追踪的文件  
 
-# git checkout:切换分支  
-**用法举例** 
+# git checkout:切换分支／恢复文件    
+**切换分支的用法举例**  
 1. 在本地由一个分支切换到另一个分支：  
    `$ git checkout 分支名`  
 2. 新建并切换到新分支：  
@@ -72,7 +73,23 @@ all: 显示未追踪文件夹下的未追踪的文件
 3. 将远程分支拉到本地并跟踪：  
    `$ git checkout --track origin/远程分支名`  
    or  
-   `$ git checkout -b 本地分支名  origin/远程分支名` 
+   `$ git checkout -b 本地分支名  origin/远程分支名`   
+
+**恢复文件的用法举例**    
+1. 从暂存区恢复（可以简单的理解为重新下载的意思）  
+   例如用rm命令把hello.txt删掉了：  
+   `$ rm hello.txt`  
+   这个时候想恢复，用以下命令：  
+   `$ git checkout -- hello.txt`    
+
+2. 从git管理区（git仓库）恢复  
+   例如用git rm命令把hello.txt删掉了：  
+   `$ git rm hello.txt`  
+   这个时候想恢复的话，可以用以下一个命令:  
+   `$ git checkout HEAD hello.txt`  
+   也可以用以下两个命令：  
+   ` git reset HEAD hello.txt`  
+   ` git checkout [--] hello.txt`    
 
 # git clean：删除不是管理对象的文件
 格式：git clean [选项] [dictionary]   
