@@ -51,10 +51,21 @@ example:
   2. 只是从暂存区里面删除  
   `$ git rm --cached hello.txt`  
 
-  3. 用-r选项递归删除文件夹下的内容     
+  3. 用-r选项递归删除文件夹下的内容  
+  假设存在一下文件夹结构：  
+  he/  
+    hello.txt  
+    hello2.txt  
+    he2/  
+       hello3.txt   
+  执行以下命令，会嵌套删除he文件夹下的文件  
+  `$ git rm -r he`  
+  用以下命令可以恢复：  
+  `$ git checkout HEAD .`      
 
 
-# git mv
+# git mv:移动文件  
+
 
 # git diff:显示各种差分  
 1. 工作区和暂存区的查分：  
