@@ -64,8 +64,9 @@ example:
   `$ git checkout HEAD .`      
 
 
-# git mv:移动文件  
-
+# git mv:移动文件／重命名      
+  example:    
+  `git mv hello.txt hello_bk.txt`  
 
 # git diff:显示各种差分  
 1. 工作区和暂存区的查分：  
