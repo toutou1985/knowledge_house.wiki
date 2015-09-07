@@ -5,7 +5,7 @@ example:
 这个命令会把远程仓库克隆到本地一个名叫knowledge_house.wiki的目录中。  
 **如果想克隆到别的名字的目录中，在命令最后加目录名。**    
 比如：  
-`git clone https://github.com/toutou1985/knowledge_house.wiki.git` knowledge_house_local  
+`git clone https://github.com/toutou1985/knowledge_house.wiki.git knowledge_house_local`     
 
 # git add  
 git add有以下作用：  
