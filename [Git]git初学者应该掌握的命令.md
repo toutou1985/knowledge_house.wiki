@@ -195,7 +195,9 @@ all: 显示未追踪文件夹下的未追踪的文件
 [git reset: 参考URL](http://blog.csdn.net/hudashi/article/details/7664464)
 
   
-# git merge
+# git merge  
+
+[git merge参考](http://qiita.com/LOUIS_rui/items/8e66f6f8f1a536830081)  
 
 # git cherry-pick
 
