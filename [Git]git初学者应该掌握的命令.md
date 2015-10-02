@@ -34,6 +34,8 @@ example:
    `$ git push origin :远程分支名`  
    //省略本地分支名，则表示删除指定的远程分支。因为等同于推送一个空的本地分支到远程分支。  
 
+**关联本地和远程分支：**git branch --set-upstream my_branch origin/my_branch
+
 # git rm：从暂存区里和工作区里删除文件  
   格式：git rm [选项] 文件名  
   
