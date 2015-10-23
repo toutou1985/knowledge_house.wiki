@@ -241,7 +241,11 @@ all: 显示未追踪文件夹下的未追踪的文件
 
 # git pull
 
-# git push
+# git push：把本地的更改推送到远程  
+示例:   
+`$git push -u origin honban_server_3.0_tel_certify_20151023:honban_server_3.0_tel_certify_20151023`   
+把本地的名为honban_server_3.0_tel_certify_20151023的分支推送到远程。   
+-u 选项表示自动追踪（pull push的时候不用指定分支，直接用git pull和git push就行） 
 
 # git remote
 
