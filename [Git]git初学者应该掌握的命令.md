@@ -196,7 +196,10 @@ all: 显示未追踪文件夹下的未追踪的文件
 
 [git reset: 参考URL](http://blog.csdn.net/hudashi/article/details/7664464)
 
-  
+# git revert：撤销某次操作  
+格式: `git revert commit号`  
+作用：撤销某次操作,而且这次操作之前和之后的commit和history都会保留, 并把这次撤销操作作为最新的一次提交    
+ 
 # git merge  
 
 [git merge参考](http://qiita.com/LOUIS_rui/items/8e66f6f8f1a536830081)  
