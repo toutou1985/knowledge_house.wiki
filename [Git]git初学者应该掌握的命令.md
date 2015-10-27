@@ -100,11 +100,13 @@ all: 显示未追踪文件夹下的未追踪的文件
 1. 在本地由一个分支切换到另一个分支：  
    `$ git checkout 分支名`  
 2. 新建并切换到新分支：  
-   `$ git checkout -b 分支名`
+   `$ git checkout -b 分支名`  
 3. 将远程分支拉到本地并跟踪：  
    `$ git checkout --track origin/远程分支名`  
    or  
    `$ git checkout -b 本地分支名  origin/远程分支名`   
+4. 指定commit号新建并切换到一个分支:  
+   `$ git checkout -b branch_name commitID`      
 
 **恢复文件的用法举例**    
 1. 从暂存区恢复（可以简单的理解为重新下载的意思）  
