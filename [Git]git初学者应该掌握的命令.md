@@ -21,7 +21,7 @@ example:
 
 git add的取消命令:  
 `$ git rm --cached file_name`  
-`$ git rm --cached directory_name`  
+`$ git rm -r --cached directory_name`  
 
 [git add参考URL](http://qiita.com/YusukeHigaki/items/06e38eec96387d408780)  
 
