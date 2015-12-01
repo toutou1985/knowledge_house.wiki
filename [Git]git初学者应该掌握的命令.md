@@ -19,6 +19,10 @@ example:
   `$ git add -u` //只把有过修改的&删除的文件放到暂存区，但是不包括新增加的    
   `$ git add -A` //是[git add .]和［git add -u］的并集，包括：新增加的&有修改的&删除的  
 
+git add的取消命令:  
+`$ git rm --cached file_name`  
+`$ git rm --cached directory_name`  
+
 [git add参考URL](http://qiita.com/YusukeHigaki/items/06e38eec96387d408780)  
 
 # git commit：把暂存区的内容提交到git仓库  
